@@ -1,0 +1,1 @@
+import"../chunks/DsnmJJEf.js";import"../chunks/CBlox9XC.js";import{f as e,a}from"../chunks/by1mYEsk.js";var m=e("<h1></h1>");function h(t){var o=m();o.textContent="Hello Devon, welcome to homepage !",a(t,o)}export{h as component};
